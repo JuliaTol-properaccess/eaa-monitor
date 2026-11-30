@@ -182,5 +182,13 @@
     "without_statement": 20,
     "errors": 0,
     "pct_with": 17
+  },
+  {
+    "date": "2026-11-30",
+    "total": 24,
+    "with_statement": 4,
+    "without_statement": 20,
+    "errors": 0,
+    "pct_with": 17
   }
 ]
