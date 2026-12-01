@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-24",
+  "generated": "2026-12-01",
   "engine": "axe-core 4.11.4",
   "scope": "WCAG 2.2 A/AA (best-practice uitgesloten)",
   "detail_url": "https://wcag-scan.nl/",
   "summary": {
-    "total": 339,
-    "fouten": 244,
-    "schoon": 70,
-    "niet_scanbaar": 25,
-    "pct_fouten_van_gescand": 78
+    "total": 337,
+    "fouten": 242,
+    "schoon": 74,
+    "niet_scanbaar": 21,
+    "pct_fouten_van_gescand": 77
   },
   "sites": {
     "https://www.123-3d.nl": {
@@ -75,14 +75,6 @@
       "status": "fouten",
       "url": "https://www.autoverzekering.nl"
     },
-    "https://www.babywinkel.be": {
-      "status": "fouten",
-      "url": "https://www.babywinkel.be"
-    },
-    "https://www.babywinkel.nl": {
-      "status": "fouten",
-      "url": "https://www.babywinkel.nl"
-    },
     "https://www.baldur-nederland.nl": {
       "status": "fouten",
       "url": "https://www.baldur-nederland.nl"
@@ -112,12 +104,8 @@
       "url": "https://www.bever.nl"
     },
     "https://www.debijenkorf.nl": {
-      "status": "niet-scanbaar",
+      "status": "schoon",
       "url": "https://www.debijenkorf.nl"
-    },
-    "https://lifestyle.bmw.com/nl/nl/home": {
-      "status": "fouten",
-      "url": "https://lifestyle.bmw.com/nl/nl/home"
     },
     "https://www.boldmonkey.com/nl": {
       "status": "fouten",
@@ -155,6 +143,10 @@
       "status": "schoon",
       "url": "https://www.Buffalo.nl"
     },
+    "https://www.bushcraftshop.nl": {
+      "status": "fouten",
+      "url": "https://www.bushcraftshop.nl"
+    },
     "https://www.c-and-a.com/nl/nl": {
       "status": "fouten",
       "url": "https://www.c-and-a.com/nl/nl/"
@@ -164,7 +156,7 @@
       "url": "https://www.cadeaubon.nl"
     },
     "https://www.cameranu.nl": {
-      "status": "niet-scanbaar",
+      "status": "fouten",
       "url": "https://www.cameranu.nl"
     },
     "https://www.modecastelijn.nl": {
@@ -182,10 +174,6 @@
     "https://www.crisp.nl": {
       "status": "fouten",
       "url": "https://www.crisp.nl"
-    },
-    "https://www.crysun.nl": {
-      "status": "fouten",
-      "url": "https://www.crysun.nl"
     },
     "https://www.cunavo.nl": {
       "status": "schoon",
@@ -220,7 +208,7 @@
       "url": "https://www.dierapotheker.nl"
     },
     "https://www.donzendekbed.nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.donzendekbed.nl"
     },
     "https://www.douxestore.nl": {
@@ -288,7 +276,7 @@
       "url": "https://flakkeenetwerk.nl"
     },
     "https://www.footlocker.nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.footlocker.nl"
     },
     "https://freshnrebel.com/nl": {
@@ -372,7 +360,7 @@
       "url": "https://www.inshared.nl"
     },
     "https://www.intertoys.nl": {
-      "status": "niet-scanbaar",
+      "status": "fouten",
       "url": "https://www.intertoys.nl"
     },
     "https://www.intratuin.nl": {
@@ -439,6 +427,10 @@
       "status": "fouten",
       "url": "https://www.keter.com"
     },
+    "https://www.kidsdeco.nl": {
+      "status": "fouten",
+      "url": "https://www.kidsdeco.nl"
+    },
     "https://www.klaverblad.nl": {
       "status": "schoon",
       "url": "https://www.klaverblad.nl"
@@ -471,6 +463,10 @@
       "status": "fouten",
       "url": "https://www.kwantum.nl"
     },
+    "https://www.kyndly.com": {
+      "status": "schoon",
+      "url": "https://www.kyndly.com"
+    },
     "https://www.lampenlicht.nl": {
       "status": "niet-scanbaar",
       "url": "https://www.lampenlicht.nl"
@@ -480,7 +476,7 @@
       "url": "https://www.laptop.nl"
     },
     "https://www.large.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.large.nl"
     },
     "https://www.leenbakker.nl": {
@@ -510,10 +506,6 @@
     "https://www.managementboek.nl": {
       "status": "fouten",
       "url": "https://www.managementboek.nl"
-    },
-    "https://www.marktconcurrent.nl": {
-      "status": "schoon",
-      "url": "https://www.marktconcurrent.nl"
     },
     "https://www.matrabike.nl": {
       "status": "fouten",
@@ -580,7 +572,7 @@
       "url": "https://www.neweco.nl"
     },
     "https://www.newpharma.nl": {
-      "status": "niet-scanbaar",
+      "status": "fouten",
       "url": "https://www.Newpharma.nl"
     },
     "https://www.nike.com/nl": {
@@ -592,7 +584,7 @@
       "url": "https://www.nostalux.nl"
     },
     "https://www.notino.nl": {
-      "status": "niet-scanbaar",
+      "status": "fouten",
       "url": "https://www.notino.nl"
     },
     "https://www.nowinsure.com": {
@@ -651,10 +643,6 @@
       "status": "fouten",
       "url": "https://www.overstappen.nl"
     },
-    "https://www.padeldirect.nl": {
-      "status": "niet-scanbaar",
-      "url": "https://www.padeldirect.nl"
-    },
     "https://www.paradigit.nl": {
       "status": "fouten",
       "url": "https://www.paradigit.nl"
@@ -662,6 +650,10 @@
     "https://www.parship.nl": {
       "status": "fouten",
       "url": "https://www.parship.nl"
+    },
+    "https://www.partydeco.nl": {
+      "status": "fouten",
+      "url": "https://www.partydeco.nl"
     },
     "https://www.passasports.nl": {
       "status": "niet-scanbaar",
@@ -712,7 +704,7 @@
       "url": "https://www.puurmieke.nl"
     },
     "https://www.rebuy.nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.rebuy.nl"
     },
     "https://www.renehoutman.nl": {
@@ -727,13 +719,13 @@
       "status": "fouten",
       "url": "https://www.risk-direct.nl"
     },
-    "https://www.rituals.com/nl-nl": {
-      "status": "schoon",
-      "url": "https://www.rituals.com/nl-nl/"
-    },
     "https://www.rituals.com/nl-nl/home": {
-      "status": "schoon",
+      "status": "fouten",
       "url": "https://www.rituals.com/nl-nl/home"
+    },
+    "https://www.rituals.com/nl-nl": {
+      "status": "fouten",
+      "url": "https://www.rituals.com/nl-nl/"
     },
     "https://www.roastmarket.nl": {
       "status": "fouten",
@@ -758,6 +750,10 @@
     "https://www.schulteherenmode.nl": {
       "status": "fouten",
       "url": "https://www.schulteherenmode.nl"
+    },
+    "https://www.sdeal.nl": {
+      "status": "fouten",
+      "url": "https://www.sdeal.nl"
     },
     "https://www.secrid.com": {
       "status": "fouten",
@@ -836,7 +832,7 @@
       "url": "https://www.sport2000.nl"
     },
     "https://www.suitableshop.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.suitableshop.nl"
     },
     "https://www.sunweb.nl": {
@@ -862,10 +858,6 @@
     "https://themeatlovers.nl": {
       "status": "fouten",
       "url": "https://themeatlovers.nl"
-    },
-    "https://www.thuiswinkel.org": {
-      "status": "fouten",
-      "url": "https://www.thuiswinkel.org"
     },
     "https://tink.nl": {
       "status": "fouten",
@@ -896,12 +888,16 @@
       "url": "https://triplejonline.nl"
     },
     "https://www.tuinmaximaal.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.tuinmaximaal.nl"
     },
     "https://www.tuinmeubelland.nl": {
       "status": "fouten",
       "url": "https://www.tuinmeubelland.nl"
+    },
+    "https://www.tuinsethoeskopen.nl": {
+      "status": "fouten",
+      "url": "https://www.tuinsethoeskopen.nl"
     },
     "https://tummytuboriginal.com": {
       "status": "fouten",
@@ -922,10 +918,6 @@
     "https://unoxovens.nl": {
       "status": "fouten",
       "url": "https://unoxovens.nl"
-    },
-    "https://www.vanbeekumspecerijen.nl": {
-      "status": "schoon",
-      "url": "https://www.vanbeekumspecerijen.nl"
     },
     "https://www.vdal.nl": {
       "status": "fouten",
@@ -948,7 +940,7 @@
       "url": "https://vansprint.nl"
     },
     "https://www.vegro.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.vegro.nl"
     },
     "https://www.veluxshop.nl": {
@@ -975,14 +967,6 @@
       "status": "fouten",
       "url": "https://www.vitakruid.nl"
     },
-    "https://vloertegelvoordeel.nl": {
-      "status": "fouten",
-      "url": "https://VloertegelVoordeel.nl"
-    },
-    "https://www.voetbaldirect.nl": {
-      "status": "niet-scanbaar",
-      "url": "https://www.voetbaldirect.nl"
-    },
     "https://www.voetbalshop.nl": {
       "status": "fouten",
       "url": "https://www.voetbalshop.nl"
@@ -990,10 +974,6 @@
     "https://www.volleybalshop.nl": {
       "status": "niet-scanbaar",
       "url": "https://www.volleybalshop.nl"
-    },
-    "https://www.vvvcadeaukaarten.nl": {
-      "status": "niet-scanbaar",
-      "url": "https://www.vvvcadeaukaarten.nl"
     },
     "https://www.washcab.com": {
       "status": "fouten",
@@ -1004,7 +984,7 @@
       "url": "https://www.waterpompshop.nl"
     },
     "https://www.wefashion.com/nl-nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.wefashion.com/nl-NL/"
     },
     "https://www.auping.com/nl": {
@@ -1015,8 +995,12 @@
       "status": "fouten",
       "url": "https://www.webvitaal.nl"
     },
+    "https://www.weddingdeco.nl": {
+      "status": "fouten",
+      "url": "https://www.weddingdeco.nl"
+    },
     "https://weekendjeweg.nl": {
-      "status": "niet-scanbaar",
+      "status": "fouten",
       "url": "https://weekendjeweg.nl"
     },
     "https://www.wehkamp.nl": {
@@ -1034,6 +1018,10 @@
     "https://www.robbersenvandenhoogen.nl": {
       "status": "fouten",
       "url": "https://www.robbersenvandenhoogen.nl"
+    },
+    "https://www.wijnjuweel.nl": {
+      "status": "fouten",
+      "url": "https://www.wijnjuweel.nl"
     },
     "https://www.wilgentenenschuttingen.nl": {
       "status": "fouten",
@@ -1067,12 +1055,16 @@
       "status": "fouten",
       "url": "https://www.yoek.nl"
     },
+    "https://www.your-look-for-less.nl": {
+      "status": "schoon",
+      "url": "https://www.your-look-for-less.nl"
+    },
     "https://www.yourdog.nl": {
       "status": "fouten",
       "url": "https://www.yourdog.nl"
     },
     "https://www.zeeman.com": {
-      "status": "schoon",
+      "status": "niet-scanbaar",
       "url": "https://www.zeeman.com"
     },
     "https://www.zen-lifestyle.nl": {
@@ -1096,7 +1088,7 @@
       "url": "https://www.abnamro.nl"
     },
     "https://www.aevitae.com": {
-      "status": "niet-scanbaar",
+      "status": "fouten",
       "url": "https://www.aevitae.com"
     },
     "https://www.allianz.nl": {
@@ -1120,7 +1112,7 @@
       "url": "https://www.brandnewday.nl"
     },
     "https://www.bunq.com": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.bunq.com"
     },
     "https://www.getbux.com": {
@@ -1247,10 +1239,6 @@
       "status": "fouten",
       "url": "https://www.50plusmobiel.nl"
     },
-    "https://www.ben.nl": {
-      "status": "fouten",
-      "url": "https://www.ben.nl"
-    },
     "https://www.budgetthuis.nl": {
       "status": "schoon",
       "url": "https://www.budgetthuis.nl"
@@ -1311,6 +1299,10 @@
       "status": "fouten",
       "url": "https://www.stenaline.nl"
     },
+    "https://www.transavia.com/nl-nl": {
+      "status": "niet-scanbaar",
+      "url": "https://www.transavia.com/nl-NL"
+    },
     "https://www.tui.nl/vliegtickets": {
       "status": "fouten",
       "url": "https://www.tui.nl/vliegtickets/"
@@ -1360,7 +1352,7 @@
       "url": "https://nextory.com/nl"
     },
     "https://www.onlinebibliotheek.nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.onlinebibliotheek.nl/"
     },
     "https://www.storytel.com/nl/nl": {
