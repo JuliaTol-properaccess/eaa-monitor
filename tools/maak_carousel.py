@@ -144,12 +144,31 @@ Zoek je eigen site op via eaa-monitor.nl.
 """
 
 
+# In de cloud-omgeving van de routine staat een Chromium van een andere
+# Playwright-versie klaar en kan er niets gedownload worden (testrun 4 december
+# 2026). Dan start het script die meegeleverde browser.
+MEEGELEVERDE_CHROMIUM = ["/opt/pw-browsers/chromium-*/chrome-linux*/chrome"]
+
+
+def start_chromium(p):
+    try:
+        return p.chromium.launch()
+    except Exception as fout:
+        import glob
+        kandidaten = sorted(c for patroon in MEEGELEVERDE_CHROMIUM for c in glob.glob(patroon))
+        if not kandidaten:
+            raise
+        print(f"let op: Playwright-Chromium start niet ({type(fout).__name__}); "
+              f"gebruik {kandidaten[-1]}", file=sys.stderr)
+        return p.chromium.launch(executable_path=kandidaten[-1])
+
+
 def drukaf(html_pad, pdf_pad):
     """Druk het gevulde sjabloon af naar PDF met headless Chromium (Playwright)."""
     from playwright.sync_api import sync_playwright
 
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        browser = start_chromium(p)
         pagina = browser.new_page(viewport={"width": 1080, "height": 1350})
         pagina.goto(html_pad.resolve().as_uri(), wait_until="load")
         pagina.evaluate("document.fonts.ready")
