@@ -198,5 +198,13 @@
     "without_statement": 8023,
     "errors": 1857,
     "pct_with": 3
+  },
+  {
+    "date": "2026-12-07",
+    "total": 10148,
+    "with_statement": 275,
+    "without_statement": 7972,
+    "errors": 1901,
+    "pct_with": 3
   }
 ]
