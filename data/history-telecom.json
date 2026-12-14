@@ -214,5 +214,13 @@
     "without_statement": 5,
     "errors": 0,
     "pct_with": 72
+  },
+  {
+    "date": "2026-12-14",
+    "total": 18,
+    "with_statement": 12,
+    "without_statement": 5,
+    "errors": 1,
+    "pct_with": 67
   }
 ]
