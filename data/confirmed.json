@@ -86,6 +86,13 @@
       "confirmed": "2026-11-16"
     },
     {
+      "name": "Alternate",
+      "url": "https://www.alternate.nl",
+      "statement_url": "https://www.alternate.nl/toegankelijkheid",
+      "statement_link_text": "Toegankelijkheid",
+      "confirmed": "2026-12-14"
+    },
+    {
       "name": "amagard.com",
       "url": "https://www.amagard.com/nl",
       "statement_url": "https://www.amagard.com/nl/toegankelijkheid",
@@ -97,7 +104,7 @@
       "url": "https://www.amazon.nl",
       "statement_url": "https://www.amazon.nl/gp/help/customer/display.html?nodeId=GUUVBZ8WGVFP8R8X&ref_=nav_foot_accessibility",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Annadiva.nl",
@@ -182,13 +189,6 @@
       "statement_url": "https://www.bever.nl/klantenservice/toegankelijkheidsverklaring.html",
       "statement_link_text": "Toegankelijkheidsverklaring",
       "confirmed": "2026-11-30"
-    },
-    {
-      "name": "Bijenkorf",
-      "url": "https://www.debijenkorf.nl",
-      "statement_url": "https://www.debijenkorf.nl/over-de-bijenkorf/toegankelijkheid",
-      "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
     },
     {
       "name": "bol.com",
@@ -370,7 +370,7 @@
       "url": "https://www.dekbedden.nl",
       "statement_url": "https://www.dekbedden.nl/toegankelijkheid/",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Delfitoys",
@@ -398,7 +398,7 @@
       "url": "https://www.donzendekbed.nl",
       "statement_url": "https://www.donzendekbed.nl/toegankelijkheid/",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "DOUXE Hotel Luxury",
@@ -510,7 +510,7 @@
       "url": "https://www.feestbeest.nl",
       "statement_url": "https://www.feestbeest.nl/toegankelijkheidsverklaring",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Fietsaccu-revisie.nl",
@@ -601,7 +601,7 @@
       "url": "https://www.harlequin.nl",
       "statement_url": "https://www.harlequin.nl/pages/toegankelijkheidsverklaring",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Hayes Brothers",
@@ -783,7 +783,7 @@
       "url": "https://www.kabrita.nl",
       "statement_url": "https://www.kabrita.nl/pages/toegankelijkheidsverklaring-kabrita-nederland",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Karpet24.nl",
@@ -860,7 +860,7 @@
       "url": "https://www.koopmetservice.nl",
       "statement_url": "https://www.koopmetservice.nl/klantenservice/toegankelijkheid",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Korfbalshop.nl",
@@ -874,7 +874,7 @@
       "url": "https://www.kozijnshop.nl",
       "statement_url": "https://www.kozijnshop.nl/toegankelijkheid",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "KPN",
@@ -1035,7 +1035,7 @@
       "url": "https://mobisite.nl",
       "statement_url": "https://mobisite.nl/pages/toegankelijkheid",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "MotoPort.nl",
@@ -1154,7 +1154,7 @@
       "url": "https://olijfbomen.nl",
       "statement_url": "https://olijfbomen.nl/toegankelijkheid",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Omoda",
@@ -1262,6 +1262,13 @@
       "confirmed": "2026-11-16"
     },
     {
+      "name": "Pets Place",
+      "url": "https://www.petsplace.nl",
+      "statement_url": "https://www.petsplace.nl/digitale-toegankelijkheidsverklaring",
+      "statement_link_text": "Digitale toegankelijkheid",
+      "confirmed": "2026-12-14"
+    },
+    {
       "name": "Picnic",
       "url": "https://www.picnic.app/nl/",
       "statement_url": "https://picnic.app/nl/toegankelijkheidsverklaring/",
@@ -1280,7 +1287,7 @@
       "url": "https://pinkgellac.com/nl",
       "statement_url": "https://pinkgellac.com/nl/pages/accessibility",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Pixum",
@@ -1329,7 +1336,7 @@
       "url": "https://www.puurmieke.nl",
       "statement_url": "https://www.puurmieke.nl/service/toegankelijkheidsverklaring/",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Raamdecoratieshop.nl",
@@ -1721,7 +1728,7 @@
       "url": "https://www.tuursleep.com",
       "statement_url": "https://www.tuursleep.com/hulp-advies/toegankelijkheid/",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Uitgeverij Zwijsen Webshop",
@@ -1735,7 +1742,7 @@
       "url": "https://www.unilux.nl",
       "statement_url": "https://www.unilux.nl/toegankelijkheidsverklaring/",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "United People GmbH / Reell",
@@ -1756,7 +1763,7 @@
       "url": "https://www.vdal.nl",
       "statement_url": "https://www.vdal.nl/toegankelijkheidsverklaring/",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Van der Garde tuinmeubelen",
@@ -1840,7 +1847,7 @@
       "url": "https://www.vitakruid.nl",
       "statement_url": "https://www.vitakruid.nl/toegankelijkheidsverklaring",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "VoetbalDirect.nl",
@@ -1994,7 +2001,7 @@
       "url": "https://www.wollendekbed.nl",
       "statement_url": "https://www.wollendekbed.nl/toegankelijkheid/",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "WoonVeilig",
@@ -2015,7 +2022,7 @@
       "url": "https://www.xenos.nl",
       "statement_url": "https://www.xenos.nl/digitale-toegankelijkheid",
       "statement_link_text": "Digitale toegankelijkheid",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Yoek",
@@ -2043,7 +2050,7 @@
       "url": "https://www.zeeman.com/nl/",
       "statement_url": "https://www.zeeman.com/nl-nl/juridisch/toegankelijkheidsverklaring",
       "statement_link_text": "Toegankelijkheid",
-      "confirmed": "2026-08-17"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "ZEEMAN Webshop",
@@ -2057,7 +2064,7 @@
       "url": "https://www.zen-lifestyle.nl",
       "statement_url": "https://www.zen-lifestyle.nl/toegankelijkheidsverklaring",
       "statement_link_text": "Toegankelijkheidsverklaring",
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-14"
     },
     {
       "name": "Zooplus",
