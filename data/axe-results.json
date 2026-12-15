@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-15",
   "engine": "axe-core 4.11.4",
   "scope": "WCAG 2.2 A/AA (best-practice uitgesloten)",
   "detail_url": "https://wcag-scan.nl/",
   "summary": {
-    "total": 343,
-    "fouten": 252,
-    "schoon": 73,
-    "niet_scanbaar": 18,
-    "pct_fouten_van_gescand": 78
+    "total": 344,
+    "fouten": 242,
+    "schoon": 77,
+    "niet_scanbaar": 25,
+    "pct_fouten_van_gescand": 76
   },
   "sites": {
     "https://www.123-3d.nl": {
@@ -54,6 +54,10 @@
     "https://www.allnatura.nl": {
       "status": "fouten",
       "url": "https://www.allnatura.nl"
+    },
+    "https://www.alternate.nl": {
+      "status": "fouten",
+      "url": "https://www.alternate.nl"
     },
     "https://www.amagard.com/nl": {
       "status": "fouten",
@@ -107,16 +111,12 @@
       "status": "fouten",
       "url": "https://www.bever.nl"
     },
-    "https://www.debijenkorf.nl": {
-      "status": "niet-scanbaar",
-      "url": "https://www.debijenkorf.nl"
-    },
     "https://www.boldmonkey.com/nl": {
       "status": "fouten",
       "url": "https://www.boldmonkey.com/nl"
     },
     "https://www.bonprix.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.bonprix.nl"
     },
     "https://www.booking.com": {
@@ -192,7 +192,7 @@
       "url": "https://www.dartswarehouse.nl"
     },
     "https://www.dehoevebuitenleven.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.dehoevebuitenleven.nl"
     },
     "https://www.derooderoos.nl": {
@@ -332,23 +332,19 @@
       "url": "https://www.heine-shop.nl"
     },
     "https://www.hekkenwereld.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.hekkenwereld.nl"
     },
     "https://hellowalls.nl": {
       "status": "fouten",
       "url": "https://hellowalls.nl"
     },
-    "https://www.hockeydirect.nl": {
-      "status": "niet-scanbaar",
-      "url": "https://www.hockeydirect.nl"
-    },
     "https://homeliving.nl": {
       "status": "schoon",
       "url": "https://homeliving.nl"
     },
     "https://nl.hudsonreed.com": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://nl.hudsonreed.com"
     },
     "https://www.ikea.com/nl/nl": {
@@ -675,6 +671,10 @@
       "status": "fouten",
       "url": "https://www.peterhahn.nl"
     },
+    "https://www.petsplace.nl": {
+      "status": "fouten",
+      "url": "https://www.petsplace.nl"
+    },
     "https://www.picnic.app/nl": {
       "status": "fouten",
       "url": "https://www.picnic.app/nl/"
@@ -800,7 +800,7 @@
       "url": "https://shopfriesland.nl"
     },
     "https://siemens-home.bsh-group.com": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://Siemens-home.bsh-group.com"
     },
     "https://www.simakobdmshop.nl": {
@@ -867,10 +867,6 @@
       "status": "fouten",
       "url": "https://www.tencate1952.com"
     },
-    "https://www.tennisdirect.nl": {
-      "status": "niet-scanbaar",
-      "url": "https://www.tennisdirect.nl"
-    },
     "https://teufelaudio.nl": {
       "status": "schoon",
       "url": "https://teufelaudio.nl"
@@ -912,7 +908,7 @@
       "url": "https://triplejonline.nl"
     },
     "https://www.tuinmaximaal.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.tuinmaximaal.nl"
     },
     "https://www.tuinmeubelland.nl": {
@@ -964,7 +960,7 @@
       "url": "https://www.vanharen.nl"
     },
     "https://www.vandeweijershop.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.vandeweijershop.nl"
     },
     "https://vansprint.nl": {
@@ -1064,7 +1060,7 @@
       "url": "https://www.witt-international.nl"
     },
     "https://www.wollendekbed.nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.wollendekbed.nl"
     },
     "https://www.woonveilig.nl/shop": {
@@ -1091,12 +1087,16 @@
       "status": "fouten",
       "url": "https://www.yourdog.nl"
     },
+    "https://www.zeeman.com/nl": {
+      "status": "niet-scanbaar",
+      "url": "https://www.zeeman.com/nl/"
+    },
     "https://www.zeeman.com": {
       "status": "niet-scanbaar",
       "url": "https://www.zeeman.com"
     },
     "https://www.zen-lifestyle.nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.zen-lifestyle.nl"
     },
     "https://www.zooplus.nl": {
@@ -1114,6 +1114,14 @@
     "https://www.abnamro.nl": {
       "status": "schoon",
       "url": "https://www.abnamro.nl"
+    },
+    "https://www.aevitae.com": {
+      "status": "fouten",
+      "url": "https://www.aevitae.com"
+    },
+    "https://www.allianz.nl": {
+      "status": "niet-scanbaar",
+      "url": "https://www.allianz.nl"
     },
     "https://www.alphabet.com/nl-nl": {
       "status": "fouten",
@@ -1152,7 +1160,7 @@
       "url": "https://www.degiro.nl"
     },
     "https://www.dsw.nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.dsw.nl"
     },
     "https://www.evivanlanschot.nl": {
@@ -1187,10 +1195,6 @@
       "status": "fouten",
       "url": "https://mobilize-fs.nl"
     },
-    "https://www.monuta.nl": {
-      "status": "fouten",
-      "url": "https://www.monuta.nl"
-    },
     "https://www.nn.nl": {
       "status": "schoon",
       "url": "https://www.nn.nl"
@@ -1204,7 +1208,7 @@
       "url": "https://www.ohra.nl"
     },
     "https://www.onvz.nl": {
-      "status": "schoon",
+      "status": "fouten",
       "url": "https://www.onvz.nl"
     },
     "https://www.reaal.nl": {
@@ -1248,7 +1252,7 @@
       "url": "https://www.vgz.nl"
     },
     "https://www.vwpfs.nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.vwpfs.nl"
     },
     "https://www.zilverenkruis.nl": {
@@ -1262,10 +1266,6 @@
     "https://www.50plusmobiel.nl": {
       "status": "fouten",
       "url": "https://www.50plusmobiel.nl"
-    },
-    "https://www.ben.nl": {
-      "status": "niet-scanbaar",
-      "url": "https://www.ben.nl"
     },
     "https://www.budgetthuis.nl": {
       "status": "schoon",
@@ -1308,7 +1308,7 @@
       "url": "https://www.ziggo.nl"
     },
     "https://www.dfds.com/nl-nl": {
-      "status": "fouten",
+      "status": "schoon",
       "url": "https://www.dfds.com/nl-nl"
     },
     "https://www.eurostar.com/nl-nl": {
@@ -1326,6 +1326,10 @@
     "https://www.stenaline.nl": {
       "status": "fouten",
       "url": "https://www.stenaline.nl"
+    },
+    "https://www.transavia.com/nl-nl": {
+      "status": "niet-scanbaar",
+      "url": "https://www.transavia.com/nl-NL"
     },
     "https://www.tui.nl/vliegtickets": {
       "status": "fouten",
@@ -1368,7 +1372,7 @@
       "url": "https://www.bookbeat.com/nl"
     },
     "https://www.kobo.com/nl/nl": {
-      "status": "fouten",
+      "status": "niet-scanbaar",
       "url": "https://www.kobo.com/nl/nl"
     },
     "https://nextory.com/nl": {
