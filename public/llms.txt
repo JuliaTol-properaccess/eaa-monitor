@@ -15,10 +15,10 @@ De EAA Monitor brengt alle praktische informatie over de European Accessibility 
 
 ## Actuele cijfers
 <!-- MEASUREMENT:START -->
-Laatste meting (14 december 2026): 10148 webshops gecontroleerd,
-275 (3%) met toegankelijkheidsverklaring,
-7798 (77%) zonder, en
-2075 (20%) niet te controleren.
+Laatste meting (21 december 2026): 9303 webshops gecontroleerd,
+247 (3%) met toegankelijkheidsverklaring,
+6864 (74%) zonder, en
+2192 (24%) niet te controleren.
 <!-- MEASUREMENT:END -->
 
 <!-- FIN-MEASUREMENT:START -->
